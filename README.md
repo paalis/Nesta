@@ -8,8 +8,7 @@ Enkel, statisk nettside for Nesta Eiendom i Selbu: `index.html`, `style.css` og 
 
 ## Bilder
 
-- **E i Selbu:** legg et bilde i `assets/img/e-i-selbu.jpg` (gjerne liggende, ca. 4:3).
-  Til bildet finnes, viser siden en mørk flate med en stor «E».
+- **E-laget:** `assets/img/e-i-selbu.jpg` (bytt filen for å endre bildet, gjerne liggende ca. 4:3).
 - **Historisk bilde:** «Selbu, før 1948», Røske og Røstad, digitalisert av NTNU,
   [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Selbu,_f%C3%B8r_1948.jpg).
   Hentes fra Wikimedia Commons. Kreditering står under bildet på siden.
