@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-80 -80 160 160" fill="currentColor">
+  <g id="p"><path d="M0 -4 L15.3 -41 L0 -77.9 L-15.3 -41 Z"/></g>
+  <use href="#p" transform="rotate(45)"/><use href="#p" transform="rotate(90)"/>
+  <use href="#p" transform="rotate(135)"/><use href="#p" transform="rotate(180)"/>
+  <use href="#p" transform="rotate(225)"/><use href="#p" transform="rotate(270)"/>
+  <use href="#p" transform="rotate(315)"/>
+</svg>
