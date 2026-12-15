@@ -46,9 +46,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; mar
   color: var(--stein);
   padding-left: .55rem; border-left: 1px solid var(--stein);
 }
-nav { display: flex; gap: 1.75rem; }
-nav a { white-space: nowrap; text-decoration: none; font-size: .95rem; color: var(--stein); }
-nav a:hover { color: var(--kull); }
 
 /* Hero */
 .hero {
@@ -148,11 +145,8 @@ footer p {
   .topbar { padding: 1.25rem; }
   .wm-name { font-size: 1.35rem; }
   .wm-sub { font-size: .6rem; letter-spacing: .2em; }
-  nav { gap: .9rem; }
-  nav a { font-size: .875rem; }
-  .hero { padding-top: 2.5rem; padding-bottom: 3.5rem; }
+    .hero { padding-top: 2.5rem; padding-bottom: 3.5rem; }
   .split, .history { grid-template-columns: 1fr; gap: 2rem; }
   .history .photo { order: 1; }
-  nav a:first-child { display: none; }
   .section { padding-top: 3.5rem; padding-bottom: 3.5rem; }
 }
