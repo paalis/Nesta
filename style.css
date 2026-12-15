@@ -32,14 +32,20 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; mar
   justify-content: space-between;
   gap: 1rem;
 }
-.brand {
-  white-space: nowrap;
-  display: flex; align-items: center; gap: .6rem;
-  text-decoration: none;
-  font-family: var(--serif); font-size: 1.35rem; font-weight: 600;
+.wordmark {
+  display: inline-flex; align-items: baseline; gap: .55rem;
+  text-decoration: none; white-space: nowrap;
 }
-.brand em { font-style: normal; font-weight: 400; color: var(--stein); }
-.rose { width: 1.6rem; height: 1.6rem; fill: var(--rod); }
+.wm-name {
+  font-family: var(--serif); font-weight: 600;
+  font-size: 1.6rem; letter-spacing: -.01em; line-height: 1;
+}
+.wm-sub {
+  font-size: .72rem; font-weight: 500;
+  text-transform: uppercase; letter-spacing: .28em;
+  color: var(--stein);
+  padding-left: .55rem; border-left: 1px solid var(--stein);
+}
 nav { display: flex; gap: 1.75rem; }
 nav a { white-space: nowrap; text-decoration: none; font-size: .95rem; color: var(--stein); }
 nav a:hover { color: var(--kull); }
@@ -48,11 +54,7 @@ nav a:hover { color: var(--kull); }
 .hero {
   max-width: var(--maks);
   margin: 0 auto;
-  padding: 4rem 1.5rem 5rem;
-  display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  align-items: center;
-  gap: 3rem;
+  padding: 5rem 1.5rem 6rem;
 }
 .eyebrow {
   text-transform: uppercase; letter-spacing: .14em;
@@ -70,10 +72,6 @@ h1 { font-size: clamp(2.4rem, 5.5vw, 4rem); letter-spacing: -.01em; }
   transition: background .2s;
 }
 .button:hover { background: var(--rod); }
-.hero-rose {
-  width: 100%; max-width: 320px; justify-self: center;
-  fill: var(--kull);
-}
 
 /* Strikkebord, inspirert av selbumønster */
 .band {
@@ -91,35 +89,41 @@ h1 { font-size: clamp(2.4rem, 5.5vw, 4rem); letter-spacing: -.01em; }
 }
 h2 { font-size: clamp(1.8rem, 3.5vw, 2.4rem); margin-bottom: 2.5rem; }
 
-.cards {
+/* E og historie */
+.split, .history {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 4rem;
+  align-items: center;
 }
-.cards article {
-  border-top: 2px solid var(--kull);
-  padding-top: 1.25rem;
-}
-.num { font-family: var(--serif); color: var(--rod); font-size: .95rem; }
-.cards h3 { font-size: 1.4rem; margin: .4rem 0 .6rem; }
-.cards p { margin: 0; color: #3d4144; }
-
-/* Selbu */
-.heritage {
-  display: grid;
-  grid-template-columns: 1fr 1.5fr;
-  gap: 3rem;
+.history {
+  grid-template-columns: 1.1fr 1fr;
   background: var(--ull-2);
   max-width: none;
   padding-left: max(1.5rem, calc((100vw - var(--maks)) / 2 + 1.5rem));
   padding-right: max(1.5rem, calc((100vw - var(--maks)) / 2 + 1.5rem));
 }
-.heritage h2 { margin-bottom: 1rem; }
-.heritage-intro p { color: #3d4144; margin: 0; }
-.facts { margin: 0; display: grid; gap: 1.75rem; }
-.facts div { padding-left: 1.25rem; border-left: 2px solid var(--stein); }
-.facts dt { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; }
-.facts dd { margin: .3rem 0 0; color: #3d4144; }
+.split h2, .history h2 { margin-bottom: 1.25rem; }
+.split-text p, .history-text p { color: #3d4144; margin: 0 0 1rem; }
+.split-text a { color: var(--rod); }
+
+.photo { margin: 0; }
+.photo img {
+  display: block; width: 100%;
+  aspect-ratio: 4 / 3; object-fit: cover;
+  border-radius: 2px;
+}
+.photo-old img { filter: grayscale(1) contrast(1.05) sepia(.15); }
+.photo figcaption { font-size: .82rem; color: var(--stein); margin-top: .6rem; }
+.photo figcaption a { color: inherit; }
+.photo-placeholder { display: none; }
+.photo.is-empty .photo-placeholder {
+  display: grid; place-items: center;
+  aspect-ratio: 4 / 3;
+  background: var(--kull); color: var(--ull);
+  font-family: var(--serif); font-size: clamp(5rem, 14vw, 9rem); font-weight: 600;
+  border-radius: 2px;
+}
 
 /* Kontakt */
 .contact h2 { margin-bottom: 1rem; }
@@ -142,11 +146,13 @@ footer p {
 
 @media (max-width: 760px) {
   .topbar { padding: 1.25rem; }
-  .brand { font-size: 1.15rem; }
+  .wm-name { font-size: 1.35rem; }
+  .wm-sub { font-size: .6rem; letter-spacing: .2em; }
   nav { gap: .9rem; }
   nav a { font-size: .875rem; }
-  .hero { grid-template-columns: 1fr; padding-top: 2rem; padding-bottom: 3.5rem; }
-  .hero-rose { max-width: 160px; justify-self: start; order: -1; }
-  .cards, .heritage { grid-template-columns: 1fr; }
+  .hero { padding-top: 2.5rem; padding-bottom: 3.5rem; }
+  .split, .history { grid-template-columns: 1fr; gap: 2rem; }
+  .history .photo { order: 1; }
+  nav a:first-child { display: none; }
   .section { padding-top: 3.5rem; padding-bottom: 3.5rem; }
 }

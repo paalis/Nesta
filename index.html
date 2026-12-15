@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nesta Eiendom – eiendom i Selbu</title>
-  <meta name="description" content="Nesta Eiendom utvikler og forvalter eiendom i Selbu sentrum – med respekt for stedet og historien.">
+  <meta name="description" content="Nesta Eiendom utvikler og driver eiendom i Selbu sentrum, blant annet E i Selbu.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,79 +14,63 @@
 <body>
 
   <header class="topbar">
-    <a href="#" class="brand" aria-label="Nesta Eiendom, til toppen">
-      <svg class="rose" viewBox="-80 -80 160 160" aria-hidden="true"><use href="#selburose"/></svg>
-      <span>Nesta <em>Eiendom</em></span>
+    <a href="#" class="wordmark" aria-label="Nesta Eiendom, til toppen">
+      <span class="wm-name">Nesta</span>
+      <span class="wm-sub">Eiendom</span>
     </a>
     <nav aria-label="Hovedmeny">
-      <a href="#om">Om oss</a>
-      <a href="#selbu">Selbu</a>
+      <a href="#e">E i Selbu</a>
+      <a href="#historie">Historie</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <div class="hero-text">
-        <p class="eyebrow">Selbu sentrum · Trøndelag</p>
-        <h1>Gode steder å bo,<br>arbeide og møtes.</h1>
-        <p class="lead">Nesta Eiendom utvikler og forvalter eiendom i Selbu – med langsiktighet, lokalkunnskap og respekt for det som har formet bygda.</p>
-        <a class="button" href="#kontakt">Ta kontakt</a>
-      </div>
-      <svg class="hero-rose" viewBox="-80 -80 160 160" aria-hidden="true"><use href="#selburose"/></svg>
+      <p class="eyebrow">Selbu sentrum · Trøndelag</p>
+      <h1>Gode steder å bo,<br>arbeide og møtes.</h1>
+      <p class="lead">Nesta Eiendom utvikler og driver eiendom i Selbu, med langsiktighet, lokalkunnskap og respekt for det som har formet bygda.</p>
+      <a class="button" href="#e">Se E i Selbu</a>
     </section>
 
     <div class="band" aria-hidden="true"></div>
 
-    <section id="om" class="section">
-      <h2>Hva vi gjør</h2>
-      <div class="cards">
-        <article>
-          <span class="num">01</span>
-          <h3>Utvikling</h3>
-          <p>Vi utvikler eiendom i Selbu sentrum, fra idé og regulering til ferdig bygg.</p>
-        </article>
-        <article>
-          <span class="num">02</span>
-          <h3>Utleie</h3>
-          <p>Lokaler og boliger for folk og virksomheter som vil være en del av sentrum.</p>
-        </article>
-        <article>
-          <span class="num">03</span>
-          <h3>Forvaltning</h3>
-          <p>Vi tar vare på byggene over tid, med kort vei fra leietaker til eier.</p>
-        </article>
+    <section id="e" class="section split">
+      <div class="split-text">
+        <p class="eyebrow">Vår eiendom</p>
+        <h2>E i Selbu</h2>
+        <p>Nesta Eiendom eier og driver E, et nytt bygg midt i Selbu sentrum. Her er det plass til boliger, virksomheter og hverdagsliv, med kort vei til alt sentrum har å by på.</p>
+        <p>Ønsker du å vite mer om ledige arealer eller leiligheter i E? <a href="#kontakt">Ta kontakt med oss.</a></p>
       </div>
+      <figure class="photo photo-new">
+        <img src="assets/img/e-i-selbu.jpg" alt="E i Selbu sentrum"
+             onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+        <span class="photo-placeholder" aria-hidden="true">E</span>
+        <figcaption>E i Selbu, i dag.</figcaption>
+      </figure>
     </section>
 
-    <section id="selbu" class="section heritage">
-      <div class="heritage-intro">
-        <h2>Bygd på Selbu</h2>
-        <p>Et nest er et sted å komme hjem til. Navnet vårt og uttrykket vårt henter vi fra bygda vi hører til.</p>
+    <section id="historie" class="section history">
+      <figure class="photo photo-old">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Selbu%2C_f%C3%B8r_1948.jpg/960px-Selbu%2C_f%C3%B8r_1948.jpg"
+             alt="Gammelt fotografi med utsikt over Selbu og Selbu kirke, sett mot nord, før 1948" loading="lazy">
+        <figcaption>Selbu med kirka, før 1948. Foto: Røske og Røstad, digitalisert av NTNU.
+          <a href="https://commons.wikimedia.org/wiki/File:Selbu,_f%C3%B8r_1948.jpg">CC BY-SA 4.0</a></figcaption>
+      </figure>
+      <div class="history-text">
+        <p class="eyebrow">Historie</p>
+        <h2>Et sentrum med lange røtter</h2>
+        <p>Folk har bodd, drevet jord og handlet rundt Selbusjøen i over tusen år. Kirka i Mebonden har stått siden middelalderen, og rundt den vokste bygdesenteret fram, med handel, håndverk og steder der folk møttes.</p>
+        <p>Selbu er kjent for kvernsteinen fra fjellet og strikketradisjonen. Det er en bygd bygget på arbeid, kvalitet og fellesskap. Den tradisjonen vil vi føre videre når vi utvikler sentrum for dem som bor her i dag.</p>
       </div>
-      <dl class="facts">
-        <div>
-          <dt>Kvernstein</dt>
-          <dd>I flere hundre år ble det hogd kvernstein i Selbu-fjellene og fraktet ut over hele landet. Grå stein og solid håndverk er grunntonen vår.</dd>
-        </div>
-        <div>
-          <dt>Selbuvotten</dt>
-          <dd>Selburosa, den åttebladede stjernen fra selbustrikken, er blitt et kjent symbol for bygda. Den er også vårt merke.</dd>
-        </div>
-        <div>
-          <dt>Selbusjøen</dt>
-          <dd>Sjøen har samlet bygda og knyttet den til omverdenen. Vi bygger for et sentrum folk vil være i.</dd>
-        </div>
-      </dl>
     </section>
 
     <section id="kontakt" class="section contact">
       <h2>Kontakt</h2>
       <p>Interessert i lokaler, bolig eller samarbeid? Ta gjerne kontakt.</p>
       <ul>
-        <li><span>E-post</span><a href="mailto:post@nesta.no">post@nesta.no</a></li>
-        <li><span>Telefon</span><a href="tel:+4700000000">000 00 000</a></li>
-        <li><span>Adresse</span>Selbu sentrum, 7580 Selbu</li>
+        <li><span>E-post</span><a href="mailto:post@nestaeiendom.no">post@nestaeiendom.no</a></li>
+        <li><span>Sted</span>Selbu sentrum, 7580 Selbu</li>
       </ul>
     </section>
   </main>
@@ -96,17 +80,6 @@
     <p>© <span id="year">2026</span> Nesta Eiendom · Selbu</p>
   </footer>
 
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <defs>
-      <g id="selburose">
-        <path id="petal" d="M0 -4 L15.3 -41 L0 -77.9 L-15.3 -41 Z"/>
-        <use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(90)"/>
-        <use href="#petal" transform="rotate(135)"/><use href="#petal" transform="rotate(180)"/>
-        <use href="#petal" transform="rotate(225)"/><use href="#petal" transform="rotate(270)"/>
-        <use href="#petal" transform="rotate(315)"/>
-      </g>
-    </defs>
-  </svg>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
